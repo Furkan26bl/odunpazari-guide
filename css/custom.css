@@ -1,0 +1,17 @@
+/* =========================================
+   BOOTSTRAP OVERRIDES — ODUNPAZARI GUIDE (E6)
+   Loaded AFTER bootstrap.min.css
+   ========================================= */
+.navbar-odunpazari { background-color: #1B3B5A; }
+.navbar-odunpazari .navbar-brand, .navbar-odunpazari .nav-link { color: #FFFFFF; }
+.navbar-odunpazari .nav-link.active { border-bottom: 3px solid #E09F3E; font-weight: 600; }
+
+.btn-primary { background-color: #1B3B5A; border-color: #1B3B5A; }
+.btn-primary:hover { background-color: #11263B; border-color: #11263B; }
+
+.btn-terracotta { background-color: #9E2A2B; border-color: #9E2A2B; color: #FFFFFF; }
+.btn-terracotta:hover { background-color: #7A1F20; color: #FFFFFF; }
+
+.hero-odunpazari { background: linear-gradient(135deg, #1B3B5A 0%, #2C557D 100%); color: #FFFFFF; border-radius: 0.75rem; }
+.card-odunpazari { border: none; border-top: 4px solid #9E2A2B; box-shadow: 0 4px 12px rgba(22, 36, 46, 0.08); }
+.footer-odunpazari { background-color: #16242E; color: #F8F9FA; }

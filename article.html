@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic article on Artificial Intelligence's contribution to Web accessibility (WCAG 2.2).">
+  <title>AI &amp; Web Accessibility | Odunpazarı Guide</title>
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <header id="top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-odunpazari" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Odunpazarı Guide</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="places.html">Historic Houses &amp; Sites</a></li>
+            <li class="nav-item"><a class="nav-link" href="gastronomy.html">Local Gastronomy</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="article.html">AI &amp; Accessibility</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <div class="row g-4">
+      <article class="col-lg-8 bg-white p-4 p-md-5 rounded border">
+        <header class="mb-4 border-bottom pb-3">
+          <span class="badge bg-primary mb-2">Research Article · Draft v1 (75% Complete)</span>
+          <h1>AI's Contribution to Web Accessibility: Opportunities, Limits, and Human Responsibility</h1>
+          <p class="text-muted mb-0">Published on <time datetime="2026-11-25">November 25, 2026</time> · Client-Side Web Programming (ISLA Gaia)</p>
+        </header>
+
+        <section class="mb-4">
+          <h2>1. Introduction and Guiding Question</h2>
+          <p>The modern Web serves as an essential public infrastructure for education, tourism, governance, and commerce. However, millions of users with visual, auditory, motor, or cognitive disabilities still encounter digital barriers caused by missing alternative text, poor colour contrast, and non-semantic markup. This article investigates a central guiding question: <strong>to what extent can Artificial Intelligence (AI) accelerate conformance with the Web Content Accessibility Guidelines (WCAG 2.2) without replacing human judgement?</strong></p>
+          <p>While automated tools and machine learning models have transformed how developers detect and remediate accessibility barriers, relying exclusively on algorithmic fixes introduces new risks. Understanding both the capabilities and boundaries of AI is essential for building genuinely inclusive websites.</p>
+        </section>
+
+        <section class="mb-4">
+          <h2>2. Computer Vision and Automated Alternative Text</h2>
+          <p>One of the most immediate contributions of AI lies in computer vision and multimodal language models capable of generating descriptive <code>alt</code> attributes for images. For blind and low-vision users relying on screen readers such as NVDA, JAWS, or VoiceOver, unlabelled images create major gaps in comprehension.</p>
+          <p>Modern vision-language models can identify objects, scenes, and embedded text within photographs. Nevertheless, <mark>context determines meaning</mark>: an image of the traditional Ottoman timber-framed houses of Odunpazarı on a tourism portal requires different descriptive emphasis than the same photograph in an architectural restoration archive. AI can draft initial descriptions, but human editors must verify whether an image is informative or purely decorative (<code>alt=""</code>).</p>
+        </section>
+
+        <section class="mb-4">
+          <h2>3. Speech Recognition, Live Captioning, and Cognitive Support</h2>
+          <p>Automatic Speech Recognition (ASR) powered by deep neural networks has dramatically lowered the cost of providing real-time captions and transcripts for audio and video content. This directly supports deaf and hard-of-hearing users while also benefiting non-native speakers and users in noisy environments.</p>
+          <p>Furthermore, Large Language Models (LLMs) assist users with cognitive and reading disabilities by summarising dense technical texts, translating complex administrative jargon into plain language, and offering customizable reading interfaces. When paired with clean semantic HTML5 landmarks (<code>main</code>, <code>nav</code>, <code>article</code>), assistive agents can parse and adapt page content reliably.</p>
+        </section>
+
+        <section class="mb-4">
+          <h2>4. AI-Assisted Auditing vs. Overlay Widgets</h2>
+          <p>In development workflows, AI-enhanced auditing tools complement rule-based engines like Lighthouse, axe DevTools, and WAVE by grouping repetitive DOM errors and suggesting semantic refactoring. However, commercial "accessibility overlay" scripts that claim to fix WCAG violations automatically via client-side JavaScript injection often fail keyboard navigation tests and interfere with native assistive technologies.</p>
+        </section>
+
+        <section class="mb-4">
+          <h2>5. Preliminary Conclusion</h2>
+          <p>Artificial Intelligence acts as a powerful force multiplier for Web accessibility when integrated into the design and authoring stages—generating draft image descriptions, captions, and code audits. Yet true accessibility remains a human-centred engineering discipline grounded in semantic HTML, sufficient contrast, and real user testing.</p>
+        </section>
+
+        <footer class="border-top pt-3 mt-4">
+          <h2 class="h5">Bibliographic References (6 Sources)</h2>
+          <ol class="small">
+            <li>W3C. (2023). <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>. Available at: <a href="https://w3.org" target="_blank" rel="noopener noreferrer">https://w3.org</a> (Accessed: 2026-11-25).</li>
+            <li>WebAIM. (2026). <em>The WebAIM Million: An annual accessibility analysis of the top 1,000,000 home pages</em>. Available at: <a href="https://webaim.org" target="_blank" rel="noopener noreferrer">https://webaim.org</a> (Accessed: 2026-11-25).</li>
+            <li>Morris, M. R. (2020). <em>AI and Accessibility: A Discussion of Ethical Considerations</em>. Communications of the ACM, 63(6), 35–37. Available at: <a href="https://acm.org" target="_blank" rel="noopener noreferrer">https://acm.org</a> (Accessed: 2026-11-25).</li>
+            <li>Deque Systems. (2025). <em>Automated Accessibility Testing Coverage and Limitations</em>. Available at: <a href="https://deque.com" target="_blank" rel="noopener noreferrer">https://deque.com</a> (Accessed: 2026-11-25).</li>
+            <li>WHATWG. (2026). <em>HTML Living Standard — Semantics, Structure, and APIs of HTML Documents</em>. Available at: <a href="https://whatwg.org" target="_blank" rel="noopener noreferrer">https://whatwg.org</a> (Accessed: 2026-11-25).</li>
+            <li>W3C WAI. (2024). <em>Accessibility Principles and Assistive Technologies</em>. Available at: <a href="https://w3.org" target="_blank" rel="noopener noreferrer">https://w3.org</a> (Accessed: 2026-11-25).</li>
+          </ol>
+        </footer>
+      </article>
+
+      <aside class="col-lg-4">
+        <div class="bg-white p-4 rounded border mb-4">
+          <h2 class="h5">Article Outline (E4)</h2>
+          <ul class="mb-0">
+            <li>Guiding Question &amp; Scope</li>
+            <li>Computer Vision &amp; Alt Text</li>
+            <li>ASR &amp; Cognitive Accessibility</li>
+            <li>Auditing vs. Overlays</li>
+            <li>Conclusion &amp; References</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="footer-odunpazari py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; 2026 Odunpazarı Guide — Client-Side Web Programming (ISLA Gaia)</p>
+      <a href="#top" class="btn btn-outline-light btn-sm">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://jsdelivr.net"></script>
+</body>
+</html>

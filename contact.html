@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Useful tourist contacts and interactive inquiry form for Historic Odunpazarı Houses in Eskişehir.">
+  <title>Contact | Odunpazarı Guide</title>
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <header id="top">
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-odunpazari" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Odunpazarı Guide</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="places.html">Historic Houses &amp; Sites</a></li>
+            <li class="nav-item"><a class="nav-link" href="gastronomy.html">Local Gastronomy</a></li>
+            <li class="nav-item"><a class="nav-link" href="article.html">AI &amp; Accessibility</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <h1 class="mb-3">Contact &amp; Visitor Information</h1>
+
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <section class="bg-white p-4 rounded border h-100">
+          <h2 class="h4">Odunpazarı Tourist Information Office</h2>
+          <p>For questions regarding walking routes, museum hours, or local cultural festivals in Eskişehir, use the official contacts below.</p>
+          <ul class="list-unstyled">
+            <li class="mb-2"><strong>Address:</strong> Paşa Mahallesi, Kemal Zeytinoğlu Cad., Odunpazarı / Eskişehir</li>
+            <li class="mb-2"><strong>Phone:</strong> <a href="tel:+902222313030">+90 222 231 30 30</a></li>
+            <li class="mb-2"><strong>Email:</strong> <a href="mailto:turizm@odunpazari.bel.tr">turizm@odunpazari.bel.tr</a></li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="col-lg-7">
+        <section class="bg-white p-4 rounded border">
+          <h2 class="h4 mb-3">Request Information or Custom Route</h2>
+          <form action="#" method="post">
+            <div class="mb-3">
+              <label for="full-name" class="form-label">Full Name *</label>
+              <input type="text" class="form-control" id="full-name" name="full_name" required minlength="3">
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address *</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="phone" class="form-label">Phone Number (10 digits)</label>
+              <input type="tel" class="form-control" id="phone" name="phone" pattern="[0-9]{10}" placeholder="5321234567">
+            </div>
+
+            <div class="mb-3">
+              <label for="visit-date" class="form-label">Planned Visit Date</label>
+              <input type="date" class="form-control" id="visit-date" name="visit_date">
+            </div>
+
+            <div class="mb-3">
+              <label for="interest" class="form-label">Main Area of Interest</label>
+              <select class="form-select" id="interest" name="interest">
+                <option value="mansions">Historic Ottoman Mansions</option>
+                <option value="museums">Modern &amp; Craft Museums (OMM, Glass Art)</option>
+                <option value="gastronomy">Local Gastronomy (Çibörek &amp; Balaban)</option>
+                <option value="accessibility">Accessible Walking Routes</option>
+              </select>
+            </div>
+
+            <fieldset class="mb-3 border p-3 rounded">
+              <legend class="fs-6 fw-semibold">Visit Type</legend>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="visit_type" id="visit-ind" value="individual" checked>
+                <label class="form-check-label" for="visit-ind">Individual / Family</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="radio" name="visit_type" id="visit-group" value="group">
+                <label class="form-check-label" for="visit-group">Organised Tour Group</label>
+              </div>
+            </fieldset>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message *</label>
+              <textarea class="form-control" id="message" name="message" rows="3" required></textarea>
+            </div>
+
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="consent" name="consent" required>
+              <label class="form-check-label" for="consent">I agree to the processing of my data to respond to this inquiry. *</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer-odunpazari py-4 mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; 2026 Odunpazarı Guide — Client-Side Web Programming (ISLA Gaia)</p>
+      <a href="#top" class="btn btn-outline-light btn-sm">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://jsdelivr.net"></script>
+</body>
+</html>

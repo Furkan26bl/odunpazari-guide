@@ -15,3 +15,12 @@
 .hero-odunpazari { background: linear-gradient(135deg, #1B3B5A 0%, #2C557D 100%); color: #FFFFFF; border-radius: 0.75rem; }
 .card-odunpazari { border: none; border-top: 4px solid #9E2A2B; box-shadow: 0 4px 12px rgba(22, 36, 46, 0.08); }
 .footer-odunpazari { background-color: #16242E; color: #F8F9FA; }
+
+/* HIGH-CONTRAST ACCESSIBILITY THEME (E8) */
+body.high-contrast-mode { background-color: #000000 !important; color: #FFFFFF !important; }
+body.high-contrast-mode .bg-white,
+body.high-contrast-mode .bg-light,
+body.high-contrast-mode .card-odunpazari,
+body.high-contrast-mode details,
+body.high-contrast-mode .odunpazari-table { background-color: #121212 !important; color: #FFFFFF !important; border-color: #E09F3E !important; }
+body.high-contrast-mode h1, body.high-contrast-mode h2, body.high-contrast-mode h3, body.high-contrast-mode summary, body.high-contrast-mode a { color: #FFD166 !important; }
